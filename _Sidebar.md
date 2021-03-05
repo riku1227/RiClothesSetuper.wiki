@@ -8,6 +8,7 @@
 
   ### ExpandOption
   * ファイル構造
+    * [Option.json](https://github.com/riku1227/RiClothesSetuper/wiki/Option.json)
   * リファレンス
 
   ### 差分テクスチャ (DiffTex)
