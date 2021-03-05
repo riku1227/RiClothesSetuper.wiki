@@ -4,6 +4,7 @@
     * [OptionPath.json](https://github.com/riku1227/RiClothesSetuper/wiki/OptionPath.json)
     * [言語ファイル](https://github.com/riku1227/RiClothesSetuper/wiki/%E8%A8%80%E8%AA%9E%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB)
   * リファレンス
+    * [OptionPath](https://github.com/riku1227/RiClothesSetuper/wiki/OptionPath)
 
   ### ExpandOption
   * ファイル構造
