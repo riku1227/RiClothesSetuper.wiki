@@ -12,6 +12,7 @@
   * リファレンス
     * [ExpandOption](https://github.com/riku1227/RiClothesSetuper/wiki/ExpandOption)
     * [CustomOption](https://github.com/riku1227/RiClothesSetuper/wiki/CustomOption)
+    * [CustomGridOption](https://github.com/riku1227/RiClothesSetuper/wiki/CustomGridOption)
 
   ### 差分テクスチャ (DiffTex)
   * ファイル構造
