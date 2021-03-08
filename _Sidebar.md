@@ -11,6 +11,7 @@
     * [Option.json](https://github.com/riku1227/RiClothesSetuper/wiki/Option.json)
   * リファレンス
     * [ExpandOption](https://github.com/riku1227/RiClothesSetuper/wiki/ExpandOption)
+    * [CustomOption](https://github.com/riku1227/RiClothesSetuper/wiki/CustomOption)
 
   ### 差分テクスチャ (DiffTex)
   * ファイル構造
