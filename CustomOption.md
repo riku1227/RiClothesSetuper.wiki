@@ -23,4 +23,5 @@ display_apply_buttonをtrueにした場合apply_filterを使用して適用ボ�
 適用ボタンを表示するようにすることで、服を導入した後からでも一部オプションを変更することができるようになります  
 主にマテリアルの設定で使用します  
 
-## 画像で説明
+## 画像
+![setuper_option_type](https://user-images.githubusercontent.com/17927874/110307268-0ed57880-8042-11eb-8aa2-d5f5c3cf0b99.png)
