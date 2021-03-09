@@ -8,7 +8,7 @@
 | argument | 文字列 | 任意 | 特定の処理タイプで使用されます |
 | is_avatar_object | 真偽値| 任意 | 処理する対象のオブジェクトがアバターのオブジェクトかどうかを設定します<br>服側のオブジェクトの場合、自動でオブジェクトの名前にIDが付与されます |
 | target_object_list | 配列(文字列) | 任意 | 処理タイプが'MOVE_BONE'以外の時に使用されます<br>処理の対象になるオブジェクトを設定します<br>オブジェクトの下に置いてあるオブジェクトを指定する場合は<br>'/'を使用してフルパスで記入します |
-| move_object_list | 配列(MoveObject) | 任意 | 処理タイプが'MOVE_BONE'の時に使用されます<br>服側のオブジェクトをアバター側に移動させることができます<br>服側のオリジナルボーンなどを良い感じに処理する時に使用されます|
+| move_object_list | 配列([MoveObject](https://github.com/riku1227/RiClothesSetuper/wiki/MoveObject)) | 任意 | 処理タイプが'MOVE_BONE'の時に使用されます<br>服側のオブジェクトをアバター側に移動させることができます<br>服側のオリジナルボーンなどを良い感じに処理する時に使用されます|
 
 ## operation_type
 | Type | 使用される要素 | 説明 |
@@ -31,6 +31,15 @@ RiCothes Setuperは複数の衣服やアクセサリーなどを一つのアバ�
 ですが、アバター側にデフォルトであるオブジェクトに対して処理を行いたい場合、IDが自動で追加されてしまうと正常に処理することができなくなってしまいます  
 
 ## 関連リンク
+* [CustomOption](https://github.com/riku1227/RiClothesSetuper/wiki/CustomOption)
+  * カスタムオプションを定義するクラス
+  * CustomOperationが使用される
+* [CustomGridOption](https://github.com/riku1227/RiClothesSetuper/wiki/CustomGridOption)
+  * グリッドオプションのを定義するクラス
+  * CustomOperationが使用される
+* [MoveObject](https://github.com/riku1227/RiClothesSetuper/wiki/MoveObject)
+  * 服側にあるオブジェクトをアバター側に移動させるオプションのときに使用されるクラス
+  * CustomOperationが使用する
 
 ## 例
 **説明用にコメントを書いています、本来はJSONファイルにコメントは書けません**  
