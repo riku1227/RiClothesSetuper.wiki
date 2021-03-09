@@ -29,7 +29,6 @@ OptionPath.jsonを使用しなかった場合もしくは`diff_tex_json_path`と
 ```jsonc
 {
   "version": 2,
-  "name": "example_cloth",
   "base_path": "../",
   "difference_texture_list": [
     { /* DifferenceTexture */ },
