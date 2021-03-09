@@ -18,4 +18,5 @@
 
   ### 差分テクスチャ (DiffTex)
   * ファイル構造
+    * [DifferenceTexture.json](https://github.com/riku1227/RiClothesSetuper/wiki/DifferenceTexture.json)
   * リファレンス
