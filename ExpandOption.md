@@ -32,6 +32,12 @@
     * Armature/cloth_skirt_02
     * Armature/skirt/cloth_skirt
 
+## 関連リンク
+* [Option.json](https://github.com/riku1227/RiClothesSetuper/wiki/Option.json)
+  * ExpandOptionを書き込むファイル
+* [CustomOption](https://github.com/riku1227/RiClothesSetuper/wiki/CustomOption)
+  * カスタムオプションを定義するクラス
+
 ## 例
 **説明用にコメントを書いています、本来はJSONファイルにコメントは書けません**  
 **RiClothes Setuperの場合読み込み時に正常に読み込めず、エラーが出ます**  
