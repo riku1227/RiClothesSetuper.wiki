@@ -11,7 +11,10 @@ OptionPath.jsonを使用しなかった場合もしくは`option_json_path`と`b
 プレハブがあるフォルダにあるOption.jsonもしくはプレハブがあるフォルダに有る"RiClothesSetuper/"フォルダの中にあるOption.jsonを読み込みます
 
 ## 構造
-リファレンスのExpand Optionを参照してください
+リファレンスの[ExpandOption](https://github.com/riku1227/RiClothesSetuper/wiki/ExpandOption)を参照してください  
+
+## 関連リンク
+[ExpandOption_Wiki](https://github.com/riku1227/RiClothesSetuper/wiki/ExpandOption)
 
 ## 例
 ```jsonc
