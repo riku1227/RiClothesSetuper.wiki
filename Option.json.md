@@ -1,5 +1,4 @@
 ## 説明
-このドキュメントはExpand Option version: 2 の情報です  
 Expand Optionを書くファイル  
 服独自のオプションを定義することができます  
 
