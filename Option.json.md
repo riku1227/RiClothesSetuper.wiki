@@ -14,7 +14,8 @@ OptionPath.jsonを使用しなかった場合もしくは`option_json_path`と`b
 リファレンスの[ExpandOption](https://github.com/riku1227/RiClothesSetuper/wiki/ExpandOption)を参照してください  
 
 ## 関連リンク
-[ExpandOption_Wiki](https://github.com/riku1227/RiClothesSetuper/wiki/ExpandOption)
+* [ExpandOption](https://github.com/riku1227/RiClothesSetuper/wiki/ExpandOption)
+  * 服の独自オプションを定義するクラス
 
 ## 例
 ```jsonc
