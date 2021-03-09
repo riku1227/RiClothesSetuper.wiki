@@ -14,6 +14,7 @@
     * [CustomOption](https://github.com/riku1227/RiClothesSetuper/wiki/CustomOption)
     * [CustomGridOption](https://github.com/riku1227/RiClothesSetuper/wiki/CustomGridOption)
     * [CustomOperation](https://github.com/riku1227/RiClothesSetuper/wiki/CustomOperation)
+    * [MoveObject](https://github.com/riku1227/RiClothesSetuper/wiki/MoveObject)
 
   ### 差分テクスチャ (DiffTex)
   * ファイル構造
