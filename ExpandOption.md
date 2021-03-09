@@ -5,7 +5,7 @@
 ## 構造
 | キー | 値 | 必須/任意 | 説明 |
 | :-------------: | :--------: | :--------: | :------------- |
-| version | 数値 | 必須 | ExpandOptionのバージョン<br>このバージョンによって処理内容が変わったりします |
+| version | 数値 | 必須 | ExpandOptionのバージョン<br>このバージョンによって処理内容が変わったりします<br>現在の最新バージョンは2です |
 | id | 文字列 | 必須 | 服の固有のID<br>ボーンの名前やオブジェクトの名前に使用されます |
 | exclude_object_list | 配列(文字列) | 任意 | この配列に書かれた服側のObjectはSetuper側で処理されないようになります<br>特殊な書式が使えます (詳しくは下に書いてます) |
 | before_move_bone | 配列([CustomOption](https://github.com/riku1227/RiClothesSetuper/wiki/CustomOption)) | 任意 | CustomOptionの配列です<br>Stuperがボーンを移動させる前に処理されます |
