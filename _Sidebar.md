@@ -22,3 +22,4 @@
   * リファレンス
     * [DifferenceTextureGenerator](https://github.com/riku1227/RiClothesSetuper/wiki/DifferenceTextureGenerator)
     * [DifferenceTexture](https://github.com/riku1227/RiClothesSetuper/wiki/DifferenceTexture)
+    * [DifferenceParts](https://github.com/riku1227/RiClothesSetuper/wiki/DifferenceParts)
