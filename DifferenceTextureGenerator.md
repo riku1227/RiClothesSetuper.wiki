@@ -13,6 +13,14 @@ DifferenceTexture.jsonに書きます
 ## 例
 **説明用にコメントを書いています、本来はJSONファイルにコメントは書けません**  
 **RiClothes Setuperの場合読み込み時に正常に読み込めず、エラーが出ます**  
+
+```
+cloth_folder/ ← base_path
+  texture/
+  prefab/
+    cloth.prefab
+    DifferenceTexture.json
+```
 ```jsonc
 {
   "version": 2,
