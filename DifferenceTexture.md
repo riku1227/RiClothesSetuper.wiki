@@ -12,6 +12,14 @@
 ## 例
 **説明用にコメントを書いています、本来はJSONファイルにコメントは書けません**  
 **RiClothes Setuperの場合読み込み時に正常に読み込めず、エラーが出ます**  
+```
+cloth_folder/ ← DifferenceTextureGenerator.base_path
+  texture/
+    cloth.png ← output_path
+  prefab/
+    cloth.prefab
+    DifferenceTexture.json
+```
 ```jsonc
 {
   "name": "服のテクスチャ",
