@@ -13,6 +13,7 @@
 | select | 数値 | 任意 | オプションのどのグリッドがデフォルトで選択されているかを設定します<br>0が一番最初になります<br>オプションタイプがgridの時に使用されます<br>デフォルトは0です |
 | grid_list | 配列([CustomGridOption](https://github.com/riku1227/RiClothesSetuper/wiki/CustomGridOption)) | 任意 | グリッドの中身を設定します<br>オプションタイプがgridの時に使用されます |
 | display_apply_button | 真偽値 | 任意 | オプションに適用ボタンを表示するかどうかを設定します<br>※詳しくは下に書いています<br>デフォルトはfalseです |
+| apply_filter_is_avatar_object | 真偽値 | 任意 | 適用フィルターのオブジェクトがアバターに<br>デフォルトであるオブジェクトかどうかを設定します<br>falseの場合は自動的にIDが付与されます<br>デフォルトはfalse(服側のオブジェクト)です |
 | apply_filter | 配列(文字列) | 任意 | 適用ボタンを表示する条件を設定します<br>※詳しくは下に書いています<br>display_apply_buttonをtrueにしたときに使用されます |
 | operation_list | 配列([CustomOperation](https://github.com/riku1227/RiClothesSetuper/wiki/CustomOperation)) | 必須 | オプションで実行される処理を設定します |
 
