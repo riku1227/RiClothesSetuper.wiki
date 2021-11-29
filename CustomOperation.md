@@ -19,6 +19,7 @@
 | DISABLE_OBJECT | target_object_list | チェックされた/選択された場合、対象のオブジェクトを無効化します |
 | SET_MATERIAL | argument<br>target_object_list | チェック/選択された場合、対象オブジェクトのマテリアルを変更します<br>マテリアルはargumentでマテリアまでのパスを指定します<br>マテリアルのパスは相対パスで記入し(拡張子のmatまで必要です)<br>ベースパスはこのオプションが書かれているファイルがあるフォルダになります |
 | MOVE_OBJECT | move_object_list | チェック/選択された場合、move_object_listで設定された'服側のオブジェクトをアバター側に移動させます' |
+| SET_BLEND_SHAPE | argument<br>target_object_list | チェック/選択された場合、指定したブレンドシェイプ(シェイプキー)の値をセットします<br>ブレンドシェイプと値の指定はargumentでします<br>例 test_shapeというブレンドシェイプ(シェイプキー)の値を100にセットする、`test_shape:100`<br>例 test_shapeとexample_shapeの値をセットする、`test_shape:100,example_shape:100` |
 | NONE | | 何もしません |
 
 ## is_avatar_object  
@@ -94,6 +95,26 @@ cloht_folder/
     { /* MoveObject */ },
     { /* MoveObject */ }
   ]
+}
+```
+* exampleというオブジェクトのtest_shapeというブレンドシェイプ(シェイプキー)の値を100にセットする
+```jsonc
+{
+  "operation_type": "SET_BLEND_SHAPE",
+  "target_object_list": [
+    "example"
+  ],
+  "argument": "test_shape:100"
+}
+```
+* exampleというオブジェクトのtest_shapeとexample_shapeとテストシェイプの値をそれぞれセットする
+```jsonc
+{
+  "operation_type": "SET_BLEND_SHAPE",
+  "target_object_list": [
+    "example"
+  ],
+  "argument": "test_shape:100,example_shape:0,テストシェイプ:100"
 }
 ```
 * 何もしない
